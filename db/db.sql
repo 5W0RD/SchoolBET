@@ -1,4 +1,3 @@
--- IT214 Final Project: School Equipment Borrowing Management System
 DROP DATABASE IF EXISTS equipment_db;
 CREATE DATABASE equipment_db;
 USE equipment_db;
@@ -63,7 +62,6 @@ CREATE TABLE returns (
   CONSTRAINT fk_ret_user FOREIGN KEY (received_by) REFERENCES users(id)
 );
 
--- Sample data (passwords: admin / admin123, staff / staff123; SHA-256 hashed)
 INSERT INTO users (username, password_hash, full_name, role) VALUES
 ('admin','240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9','System Administrator','ADMIN'),
 ('staff','10176e7b7b24d317acfcf8d2064cfd2f24e154f7b5a96603077d5ef813d6a6b6','Property Custodian','STAFF');
