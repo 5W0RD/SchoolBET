@@ -1,6 +1,5 @@
 package model;
 
-/** ABSTRACTION: a generic person; subclasses define how they are labelled. */
 public abstract class Person {
     private int id;
     private String fullName;
