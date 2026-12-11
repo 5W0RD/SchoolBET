@@ -1,6 +1,5 @@
 package model;
 
-/** Creates the right Equipment subclass from a category name. */
 public final class EquipmentFactory {
     private EquipmentFactory() { }
 
