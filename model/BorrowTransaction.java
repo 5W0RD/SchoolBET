@@ -10,7 +10,7 @@ public class BorrowTransaction {
     private LocalDate borrowDate;
     private LocalDate dueDate;
     private String purpose;
-    private String status;          // BORROWED, OVERDUE, RETURNED (display status)
+    private String status;
     private String equipmentLabel;
     private String borrowerLabel;
 

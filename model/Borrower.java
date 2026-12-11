@@ -1,9 +1,8 @@
 package model;
 
-/** INHERITANCE: Borrower extends Person. */
 public class Borrower extends Person {
     private String borrowerNo;
-    private String type;        // STUDENT, TEACHER, STAFF
+    private String type;
     private String department;
 
     public String getBorrowerNo() { return borrowerNo; }
