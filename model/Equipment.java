@@ -1,6 +1,5 @@
 package model;
 
-/** ABSTRACTION + ENCAPSULATION: base class of all borrowable equipment. */
 public abstract class Equipment {
     private int id;
     private String assetTag;
@@ -11,7 +10,6 @@ public abstract class Equipment {
     private String conditionNote;
     private EquipmentStatus status = EquipmentStatus.AVAILABLE;
 
-    /** Each equipment type has its own maximum borrowing period (POLYMORPHISM). */
     public abstract int getMaxLoanDays();
 
     public String describe() { return assetTag + " - " + name + " (" + getMaxLoanDays() + "-day loan)"; }
